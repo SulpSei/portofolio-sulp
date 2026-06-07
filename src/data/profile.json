@@ -1,0 +1,12 @@
+{
+  "nama": "Sulti Syawal",
+  "peran": "Full-Stack Developer Web & App",
+  "bio": "Mahasiswa TI di Politeknik Negeri Lhokseumawe yang memiliki minat besar di bidang pemrograman, khususnya web development, dan game development. Saya terbiasa menggunakan HTML, CSS, PHP, MySQL, C++, Assembly, Unity, serta GitHub untuk mengerjakan berbagai proyek, mulai dari website pengaduan masyarakat, dan game di Unity,",
+  "kontak": {
+    "email": "https://mail.google.com/",
+    "github": "https://github.com/sulpsei/",
+    "linkedin": "https://www.linkedin.com/",
+    "instagram": "https://www.instagram.com/sult_sy/"
+  },
+  "foto": "/assets/foto-profile.jpeg"
+}

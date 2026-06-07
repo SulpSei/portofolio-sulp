@@ -1,0 +1,28 @@
+[
+  {
+    "kategori": "Web Development",
+    "list": [
+      "Laravel",
+      "Next.js",
+      "React.js",
+      "Node.js",
+      "PHP,HTML,CSS"
+    ]
+  },
+  {
+    "kategori": "Mobile Development",
+    "list": ["React Native"]
+  },
+  {
+    "kategori": "Game Development",
+    "list": [
+      "Unity",
+      "Unreal Engine",
+      "Godot"
+    ]
+  },
+  {
+    "kategori": "Video Editing And Design",
+    "list": ["Adobe Premiere Pro", "Capcut", "Canva", "Figma"]
+  }
+]
